@@ -1,0 +1,36 @@
+{
+  "schema_version": "4.0",
+  "case_id": "syn-val-agree-001",
+  "case_name": "Synthetic Model-to-Experiment Agreement",
+  "description": "Synthetic validation example: d = +0.5 m/s, u_d = 0.5 m/s, z = 1.0 <= k=2.0 -> PASS.",
+  "observations": [
+    {
+      "observation_id": "obs-1",
+      "quantity_name": "velocity",
+      "value": 10.0,
+      "unit": "m/s",
+      "standard_uncertainty": 0.4,
+      "conditions": {
+        "independent_vars": {"x": [1.0, "m"]}
+      },
+      "provenance": "Synthetic observation fixture."
+    }
+  ],
+  "predictions": [
+    {
+      "prediction_id": "pred-1",
+      "quantity_name": "velocity",
+      "value": 10.5,
+      "unit": "m/s",
+      "numerical_uncertainty": 0.3,
+      "conditions": {
+        "independent_vars": {"x": [1.0, "m"]}
+      },
+      "provenance": "Synthetic prediction fixture."
+    }
+  ],
+  "policy": {
+    "coverage_factor": 2.0,
+    "require_uncertainty": true
+  }
+}

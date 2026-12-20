@@ -1,0 +1,23 @@
+{
+  "schema_version": "4.0",
+  "quantity_name": "synthetic_length",
+  "target_unit": "m",
+  "coverage_factor": 2.0,
+  "components": [
+    {
+      "component_id": "repeatability",
+      "evaluation_type": "type_a",
+      "distribution": "empirical_mean",
+      "standard_uncertainty": 3.0,
+      "unit": "m",
+      "degrees_of_freedom": 2
+    },
+    {
+      "component_id": "calibration",
+      "evaluation_type": "type_b",
+      "distribution": "normal",
+      "standard_uncertainty": 4.0,
+      "unit": "m"
+    }
+  ]
+}

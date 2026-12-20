@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0",
+  "history": {
+    "history_id": "syn-res-oscillatory-001",
+    "iterations": [0, 1, 2, 3, 4, 5, 6],
+    "series": [
+      {
+        "series_id": "signed_residual",
+        "values": [0.5, -0.45, 0.4, -0.35, 0.3, -0.25, 0.2],
+        "residual_definition": "Synthetic alternating-sign residual",
+        "unit": "1",
+        "signed": true
+      }
+    ],
+    "provenance": "Synthetic oscillatory signed residual history."
+  },
+  "policy": {
+    "absolute_threshold": 1e-3,
+    "window_size": 4,
+    "oscillation_sign_changes_min": 3
+  }
+}

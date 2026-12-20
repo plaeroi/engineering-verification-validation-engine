@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "study_id": "syn-grid-first-order-001",
+  "provenance": "Manufactured sequence f(h) = 10 + 4 * h at h = [0.1, 0.2, 0.4].",
+  "levels": [
+    {
+      "level_id": "fine",
+      "mesh": {
+        "mesh_id": "m1",
+        "dimension": 1,
+        "spacing": 0.1
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 10.4,
+        "unit": "m",
+        "definition": "Manufactured linear QoI f(h) = 10 + 4*h"
+      }
+    },
+    {
+      "level_id": "medium",
+      "mesh": {
+        "mesh_id": "m2",
+        "dimension": 1,
+        "spacing": 0.2
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 10.8,
+        "unit": "m",
+        "definition": "Manufactured linear QoI f(h) = 10 + 4*h"
+      }
+    },
+    {
+      "level_id": "coarse",
+      "mesh": {
+        "mesh_id": "m3",
+        "dimension": 1,
+        "spacing": 0.4
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 11.6,
+        "unit": "m",
+        "definition": "Manufactured linear QoI f(h) = 10 + 4*h"
+      }
+    }
+  ]
+}

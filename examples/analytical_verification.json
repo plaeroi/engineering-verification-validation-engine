@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "case_id": "ex-linear-001",
+  "case_name": "Linear Analytical Reference Verification",
+  "category": "analytical_comparison",
+  "description": "Verifies candidate discrete samples against f(x) = 2x + 1 within combined tolerance.",
+  "candidate": {
+    "dataset_id": "cand-linear-001",
+    "independent": [0.0, 1.0, 2.0, 3.0, 4.0],
+    "dependent": [1.0, 3.0001, 4.9999, 7.0, 9.0002],
+    "independent_unit": "m",
+    "dependent_unit": "m",
+    "independent_name": "x",
+    "dependent_name": "f"
+  },
+  "analytical_reference": {
+    "reference_id": "linear",
+    "parameters": {
+      "a": 2.0,
+      "b": 1.0
+    },
+    "independent_unit": "m",
+    "output_unit": "m",
+    "output_quantity": "f",
+    "provenance": "Closed-form linear function f(x) = 2x + 1."
+  },
+  "tolerance_policy": {
+    "mode": "combined",
+    "atol": 1e-4,
+    "rtol": 1e-4,
+    "alignment_atol": 0.0,
+    "zero_reference_policy": "separate"
+  },
+  "comparison_policy": {
+    "allow_unit_conversion": false,
+    "require_same_frame": true,
+    "allow_duplicate_coordinates": false,
+    "require_sorted_coordinates": true
+  }
+}

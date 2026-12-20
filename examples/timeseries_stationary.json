@@ -1,0 +1,18 @@
+{
+  "schema_version": "5.0",
+  "observation": {
+    "series_id": "syn-ts-stationary-001",
+    "values": [
+      10.1, 10.3, 9.8, 10.0, 10.2, 9.9, 10.1, 9.7, 10.2, 10.0,
+      9.9, 10.2, 10.1, 9.8, 10.0, 10.3, 9.8, 10.1, 9.9, 10.0,
+      10.2, 9.9, 10.1, 9.8, 10.0, 10.2, 9.9, 10.1, 10.0, 9.9
+    ],
+    "unit": "m",
+    "sample_interval": 0.1,
+    "time_unit": "s",
+    "provenance": "Synthetic stationary time-series fixture."
+  },
+  "policy": {
+    "min_samples": 20
+  }
+}

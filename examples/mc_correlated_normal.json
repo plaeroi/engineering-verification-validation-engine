@@ -1,0 +1,20 @@
+{
+  "schema_version": "5.0",
+  "run_id": "syn-mc-corr-001",
+  "model_id": "sum",
+  "output_unit": "m",
+  "inputs": [
+    {"variable_id": "x", "distribution": "normal", "unit": "m", "mean": 0.0, "std": 2.0},
+    {"variable_id": "y", "distribution": "normal", "unit": "m", "mean": 0.0, "std": 3.0}
+  ],
+  "covariance": {
+    "variable_names": ["x", "y"],
+    "matrix": [[4.0, 1.0], [1.0, 9.0]],
+    "unit": "m^2"
+  },
+  "policy": {
+    "seed": 11,
+    "num_samples": 10000,
+    "num_batches": 5
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": "2.0",
+  "history": {
+    "history_id": "syn-res-divergent-001",
+    "iterations": [0, 1, 2, 3, 4, 5],
+    "series": [
+      {
+        "series_id": "l2_residual",
+        "values": [0.1, 0.2, 0.4, 0.8, 1.6, 3.2],
+        "residual_definition": "Synthetic geometric growth r_n = 0.1 * 2^n",
+        "unit": "1"
+      }
+    ],
+    "provenance": "Synthetic divergent residual history."
+  },
+  "policy": {
+    "absolute_threshold": 1e-4,
+    "window_size": 4,
+    "divergence_slope_tol": 0.01
+  }
+}

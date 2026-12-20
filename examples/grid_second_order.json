@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "study_id": "syn-grid-second-order-001",
+  "provenance": "Manufactured sequence f(h) = 2 + 3 * h^2 at h = [0.25, 0.5, 1.0].",
+  "levels": [
+    {
+      "level_id": "coarse",
+      "mesh": {
+        "mesh_id": "m3",
+        "dimension": 2,
+        "spacing": 1.0,
+        "discretization_scheme": "second_order_central"
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 5.0,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI f(h) = 2 + 3*h^2"
+      }
+    },
+    {
+      "level_id": "medium",
+      "mesh": {
+        "mesh_id": "m2",
+        "dimension": 2,
+        "spacing": 0.5,
+        "discretization_scheme": "second_order_central"
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 2.75,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI f(h) = 2 + 3*h^2"
+      }
+    },
+    {
+      "level_id": "fine",
+      "mesh": {
+        "mesh_id": "m1",
+        "dimension": 2,
+        "spacing": 0.25,
+        "discretization_scheme": "second_order_central"
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 2.1875,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI f(h) = 2 + 3*h^2"
+      }
+    }
+  ]
+}

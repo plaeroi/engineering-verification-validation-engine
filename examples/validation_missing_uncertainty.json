@@ -1,0 +1,26 @@
+{
+  "schema_version": "4.0",
+  "case_id": "syn-val-missing-unc-001",
+  "case_name": "Synthetic Validation Missing Required Uncertainty",
+  "description": "Demonstrates INCONCLUSIVE when require_uncertainty=true and uncertainty is omitted.",
+  "observations": [
+    {
+      "observation_id": "obs-1",
+      "quantity_name": "pressure",
+      "value": 100.0,
+      "unit": "Pa"
+    }
+  ],
+  "predictions": [
+    {
+      "prediction_id": "pred-1",
+      "quantity_name": "pressure",
+      "value": 100.0,
+      "unit": "Pa"
+    }
+  ],
+  "policy": {
+    "coverage_factor": 2.0,
+    "require_uncertainty": true
+  }
+}

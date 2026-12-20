@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0",
+  "study_id": "syn-grid-unequal-ratio-001",
+  "provenance": "Demonstrates UNSUPPORTED classification when refinement ratios differ (r12=1.5, r23=2.0).",
+  "levels": [
+    {
+      "level_id": "fine",
+      "mesh": {
+        "mesh_id": "m1",
+        "dimension": 2,
+        "spacing": 0.2
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 2.12,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI"
+      }
+    },
+    {
+      "level_id": "medium",
+      "mesh": {
+        "mesh_id": "m2",
+        "dimension": 2,
+        "spacing": 0.3
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 2.27,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI"
+      }
+    },
+    {
+      "level_id": "coarse",
+      "mesh": {
+        "mesh_id": "m3",
+        "dimension": 2,
+        "spacing": 0.6
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 3.08,
+        "unit": "1",
+        "definition": "Manufactured scalar QoI"
+      }
+    }
+  ]
+}

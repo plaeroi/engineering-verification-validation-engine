@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "case_id": "ex-exp-decay-fail-001",
+  "case_name": "Exponential Decay Failing Verification",
+  "category": "analytical_comparison",
+  "description": "Demonstrates FAIL classification when candidate values exceed declared tolerance against f(t) = 10 exp(-0.5 t).",
+  "candidate": {
+    "dataset_id": "cand-exp-fail-001",
+    "independent": [0.0, 1.0, 2.0],
+    "dependent": [10.0, 6.065306597126334, 4.2],
+    "independent_unit": "s",
+    "dependent_unit": "1",
+    "independent_name": "t",
+    "dependent_name": "amplitude"
+  },
+  "analytical_reference": {
+    "reference_id": "exponential_decay",
+    "parameters": {
+      "A": 10.0,
+      "k": 0.5
+    },
+    "independent_unit": "s",
+    "output_unit": "1",
+    "output_quantity": "amplitude",
+    "provenance": "First-order decay reference f(t) = 10 * exp(-0.5 * t)."
+  },
+  "tolerance_policy": {
+    "mode": "absolute",
+    "atol": 1e-3,
+    "rtol": 0.0,
+    "alignment_atol": 0.0,
+    "zero_reference_policy": "separate"
+  }
+}

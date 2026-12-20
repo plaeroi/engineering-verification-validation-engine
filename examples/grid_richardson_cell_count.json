@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "study_id": "syn-grid-cell-count-001",
+  "provenance": "Manufactured 2D unit-square cell-count study: h = (1 / N)^(1/2) for N = [16, 64, 256].",
+  "levels": [
+    {
+      "level_id": "fine",
+      "mesh": {
+        "mesh_id": "n256",
+        "dimension": 2,
+        "cell_count": 256,
+        "domain_measure": 1.0
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 1.01171875,
+        "unit": "1",
+        "definition": "Manufactured QoI f(h) = 1 + 3*h^2"
+      }
+    },
+    {
+      "level_id": "medium",
+      "mesh": {
+        "mesh_id": "n64",
+        "dimension": 2,
+        "cell_count": 64,
+        "domain_measure": 1.0
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 1.046875,
+        "unit": "1",
+        "definition": "Manufactured QoI f(h) = 1 + 3*h^2"
+      }
+    },
+    {
+      "level_id": "coarse",
+      "mesh": {
+        "mesh_id": "n16",
+        "dimension": 2,
+        "cell_count": 16,
+        "domain_measure": 1.0
+      },
+      "qoi": {
+        "name": "qoi_scalar",
+        "value": 1.1875,
+        "unit": "1",
+        "definition": "Manufactured QoI f(h) = 1 + 3*h^2"
+      }
+    }
+  ]
+}

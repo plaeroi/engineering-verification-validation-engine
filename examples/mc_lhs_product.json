@@ -1,0 +1,16 @@
+{
+  "schema_version": "6.0",
+  "run_id": "syn-mc-lhs-001",
+  "model_id": "product",
+  "output_unit": "m^2",
+  "inputs": [
+    {"variable_id": "X", "distribution": "normal", "unit": "m", "mean": 2.0, "std": 0.1},
+    {"variable_id": "Y", "distribution": "normal", "unit": "m", "mean": 3.0, "std": 0.2}
+  ],
+  "policy": {
+    "seed": 77,
+    "num_samples": 10000,
+    "num_batches": 10,
+    "sampling_strategy": "lhs"
+  }
+}

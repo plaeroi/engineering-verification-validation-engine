@@ -1,0 +1,8 @@
+{
+  "schema_version": "4.0",
+  "model_id": "product",
+  "values": [2.0, 3.0],
+  "uncertainties": [0.1, 0.2],
+  "output_unit": "m^2",
+  "coverage_factor": 2.0
+}

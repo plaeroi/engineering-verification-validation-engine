@@ -1,0 +1,28 @@
+{
+  "schema_version": "4.0",
+  "case_id": "syn-val-disagree-001",
+  "case_name": "Synthetic Model-to-Experiment Disagreement",
+  "description": "Synthetic validation example: |d| = 2.0 > 2.0 * 0.5 -> FAIL.",
+  "observations": [
+    {
+      "observation_id": "obs-1",
+      "quantity_name": "velocity",
+      "value": 10.0,
+      "unit": "m/s",
+      "standard_uncertainty": 0.4
+    }
+  ],
+  "predictions": [
+    {
+      "prediction_id": "pred-1",
+      "quantity_name": "velocity",
+      "value": 12.0,
+      "unit": "m/s",
+      "numerical_uncertainty": 0.3
+    }
+  ],
+  "policy": {
+    "coverage_factor": 2.0,
+    "require_uncertainty": true
+  }
+}

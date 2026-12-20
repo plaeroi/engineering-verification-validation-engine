@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.0",
+  "study_id": "syn-grid-unequal-valid-001",
+  "allow_unequal_ratios": true,
+  "provenance": "Synthetic manufactured f(h) = 2 + 3*h^2 at unequal spacings h = [0.1, 0.25, 0.5].",
+  "levels": [
+    {
+      "level_id": "fine",
+      "mesh": {"mesh_id": "m1", "dimension": 2, "spacing": 0.1},
+      "qoi": {"name": "q", "value": 2.03, "unit": "1", "definition": "Manufactured f(h)=2+3h^2"}
+    },
+    {
+      "level_id": "medium",
+      "mesh": {"mesh_id": "m2", "dimension": 2, "spacing": 0.25},
+      "qoi": {"name": "q", "value": 2.1875, "unit": "1", "definition": "Manufactured f(h)=2+3h^2"}
+    },
+    {
+      "level_id": "coarse",
+      "mesh": {"mesh_id": "m3", "dimension": 2, "spacing": 0.5},
+      "qoi": {"name": "q", "value": 2.75, "unit": "1", "definition": "Manufactured f(h)=2+3h^2"}
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "3.0",
+  "case_id": "syn-cons-energy-vector-001",
+  "case_name": "Synthetic Energy Balance with Vector Flux & Volumetric Source",
+  "description": "Vector outward flux (50,0,0).(1,0,0)*2 m^2 = +100 W balanced by volumetric source 50 W/m^3 * 2 m^3 = +100 W.",
+  "control_volume": {
+    "cv_id": "cv-block-01",
+    "conserved_quantity": {
+      "name": "total_energy",
+      "kind": "energy",
+      "rate_unit": "W",
+      "quantity_unit": "J"
+    },
+    "steady_state": true,
+    "boundary_ids": ["face_east"],
+    "volume": 2.0,
+    "volume_unit": "m^3"
+  },
+  "boundary_fluxes": [
+    {
+      "boundary_id": "face_east",
+      "mode": "vector_density",
+      "unit": "W/m^2",
+      "flux_vector": [50.0, 0.0, 0.0],
+      "outward_normal": [1.0, 0.0, 0.0],
+      "area": 2.0,
+      "area_unit": "m^2"
+    }
+  ],
+  "source_terms": [
+    {
+      "source_id": "vol_heat",
+      "mode": "volumetric_density",
+      "unit": "W/m^3",
+      "description": "Uniform volumetric heat generation",
+      "source_density": 50.0
+    }
+  ],
+  "policy": {
+    "atol": 1e-12,
+    "rtol": 0.0,
+    "normalization": "max_abs_term"
+  }
+}

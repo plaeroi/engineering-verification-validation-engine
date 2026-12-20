@@ -1,0 +1,23 @@
+{
+  "schema_version": "6.0",
+  "run_id": "syn-mc-rqmc-copula-001",
+  "model_id": "sum",
+  "output_unit": "1",
+  "inputs": [
+    {"variable_id": "u1", "distribution": "uniform", "unit": "1", "low": 0.0, "high": 1.0},
+    {"variable_id": "u2", "distribution": "triangular", "unit": "1", "center": 0.5, "half_width": 0.5}
+  ],
+  "covariance": {
+    "variable_names": ["u1", "u2"],
+    "matrix": [[1.0, 0.7], [0.7, 1.0]],
+    "unit": "1"
+  },
+  "policy": {
+    "seed": 123,
+    "num_samples": 4000,
+    "num_batches": 8,
+    "sampling_strategy": "rqmc_halton",
+    "correlation_model": "gaussian_copula",
+    "num_replicates": 8
+  }
+}
